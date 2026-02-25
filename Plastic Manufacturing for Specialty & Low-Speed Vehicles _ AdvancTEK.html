@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plastic Manufacturing for Specialty & Low-Speed Vehicles | AdvancTEK</title>
+    <meta name="description" content="AdvancTEK delivers plastic manufacturing for specialty vehicles including golf carts, RVs, NEVs, and off-highway vehicles. Injection molding, thermoforming, RIM, and compression molding from a single certified source.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --navy: #152552;
+            --navy-deep: #0e1a3a;
+            --orange: #e33d24;
+            --orange-hover: #c8311b;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --mid-gray: #e0e0e0;
+            --text-dark: #333333;
+            --text-medium: #555555;
+            --text-light: #888888;
+            --max-width: 1200px;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===================== HEADER / NAV ===================== */
+        .site-header {
+            background: var(--white);
+            border-bottom: 1px solid var(--mid-gray);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+        }
+
+        .header-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            text-decoration: none;
+        }
+
+        .logo-mark {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            letter-spacing: -0.5px;
+            color: var(--navy);
+            line-height: 1;
+        }
+
+        .logo-mark span {
+            color: var(--orange);
+        }
+
+        .logo-sub {
+            font-size: 9px;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 2px;
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--navy);
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: var(--orange); }
+
+        .btn-quote {
+            display: inline-block;
+            background: var(--orange);
+            color: var(--white) !important;
+            padding: 10px 24px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .btn-quote:hover {
+            background: var(--orange-hover);
+            transform: translateY(-1px);
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--navy);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* ===================== HERO ===================== */
+        .hero {
+            position: relative;
+            background: var(--navy);
+            padding: 120px 0 160px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(227, 61, 36, 0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 30%, rgba(255,255,255,0.03) 0%, transparent 50%),
+                linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 40%, #1a3068 100%);
+            z-index: 1;
+        }
+
+        .hero-grid-pattern {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 780px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: var(--orange);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Roboto Condensed', 'Roboto', sans-serif;
+            font-weight: 700;
+            font-size: clamp(36px, 5vw, 56px);
+            line-height: 1.1;
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.75);
+            max-width: 640px;
+        }
+
+        .hero-angle {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 80px;
+            z-index: 4;
+        }
+
+        .hero-angle svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .hero-image-float {
+            position: absolute;
+            right: -40px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 420px;
+            height: 320px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+            border: 1px solid rgba(255,255,255,0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.15);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            z-index: 3;
+        }
+
+        /* ===================== INTRO SECTION ===================== */
+        .intro {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: start;
+        }
+
+        .intro-text h2 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 34px;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 24px;
+        }
+
+        .intro-text p {
+            color: var(--text-medium);
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .intro-text p:last-child { margin-bottom: 0; }
+
+        .intro-text strong { color: var(--text-dark); }
+
+        /* ===================== INLINE FORM (replaces image) ===================== */
+        .inline-form-wrapper {
+            background: var(--light-gray);
+            border: 1px solid var(--mid-gray);
+            padding: 36px 32px 32px;
+        }
+
+        .inline-form-wrapper h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 22px;
+            color: var(--navy);
+            margin-bottom: 6px;
+            line-height: 1.3;
+        }
+
+        .inline-form-wrapper > p {
+            color: var(--text-medium);
+            font-size: 13.5px;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .form-row--full {
+            grid-template-columns: 1fr;
+        }
+
+        .form-field label {
+            display: block;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+
+        .form-field label .required {
+            color: var(--orange);
+            margin-left: 2px;
+        }
+
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+            width: 100%;
+            padding: 10px 12px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+            color: var(--text-dark);
+            background: var(--white);
+            border: 1px solid #ccc;
+            outline: none;
+            transition: border-color 0.2s;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+            border-color: var(--navy);
+        }
+
+        .form-field input::placeholder,
+        .form-field textarea::placeholder {
+            color: #aaa;
+        }
+
+        .form-field select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23555' d='M1.4 0L6 4.6 10.6 0 12 1.4 6 7.4 0 1.4z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            padding-right: 32px;
+            cursor: pointer;
+        }
+
+        .form-field textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-submit {
+            margin-top: 20px;
+        }
+
+        .form-submit button {
+            display: block;
+            width: 100%;
+            background: var(--orange);
+            color: var(--white);
+            padding: 14px 24px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s;
+        }
+
+        .form-submit button:hover {
+            background: var(--orange-hover);
+            transform: translateY(-1px);
+        }
+
+        .form-disclaimer {
+            margin-top: 12px;
+            font-size: 11.5px;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* ===================== APPLICATIONS SECTION ===================== */
+        .applications {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .section-header h2 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 34px;
+            color: var(--navy);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .section-header p {
+            color: var(--text-medium);
+            font-size: 16px;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .app-card {
+            background: var(--white);
+            border: 1px solid #e8e8e8;
+            padding: 36px 28px 32px;
+            transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+            position: relative;
+        }
+
+        .app-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--orange);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s;
+        }
+
+        .app-card:hover {
+            border-color: #ccc;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+            transform: translateY(-2px);
+        }
+
+        .app-card:hover::before { transform: scaleX(1); }
+
+        .app-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .app-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: var(--white);
+            stroke-width: 1.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .app-card h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 19px;
+            color: var(--navy);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .app-card p {
+            color: var(--text-medium);
+            font-size: 14.5px;
+            line-height: 1.7;
+        }
+
+        /* ===================== PROCESSES SECTION ===================== */
+        .processes {
+            padding: 80px 0;
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .processes::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 90% 90%, rgba(227, 61, 36, 0.06) 0%, transparent 50%),
+                linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.15) 100%);
+        }
+
+        .processes .section-header h2 { color: var(--white); }
+        .processes .section-header p { color: rgba(255,255,255,0.6); }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 36px 24px 32px;
+            transition: background 0.3s, border-color 0.3s;
+        }
+
+        .process-card:hover {
+            background: rgba(255,255,255,0.07);
+            border-color: rgba(255,255,255,0.15);
+        }
+
+        .process-icon {
+            width: 52px;
+            height: 52px;
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .process-icon svg {
+            width: 26px;
+            height: 26px;
+            fill: none;
+            stroke: var(--orange);
+            stroke-width: 1.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .process-card h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--white);
+            margin-bottom: 14px;
+            line-height: 1.3;
+        }
+
+        .process-card p {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        /* ===================== WHY ADVANCTEK SECTION ===================== */
+        .why-advanctek {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 20px;
+            padding: 28px 24px;
+            border: 1px solid transparent;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .why-item:hover {
+            border-color: #e8e8e8;
+            background: var(--light-gray);
+        }
+
+        .why-number {
+            flex-shrink: 0;
+            width: 44px;
+            height: 44px;
+            background: var(--navy);
+            color: var(--white);
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .why-item h3 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        .why-item p {
+            color: var(--text-medium);
+            font-size: 14.5px;
+            line-height: 1.7;
+        }
+
+        .why-item--full {
+            grid-column: 1 / -1;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        /* ===================== FAQ SECTION ===================== */
+        .faq {
+            padding: 80px 0;
+            background: var(--light-gray);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--mid-gray);
+        }
+
+        .faq-item:first-child {
+            border-top: 1px solid var(--mid-gray);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            text-align: left;
+            padding: 24px 48px 24px 0;
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--navy);
+            cursor: pointer;
+            position: relative;
+            line-height: 1.4;
+            transition: color 0.2s;
+        }
+
+        .faq-question:hover { color: var(--orange); }
+
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--orange);
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-question::after {
+            content: '\2212';
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 0 0 24px;
+            color: var(--text-medium);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+
+        /* ===================== CTA SECTION ===================== */
+        .cta-section {
+            padding: 80px 0;
+            background: var(--navy);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, rgba(227,61,36,0.07) 0%, transparent 60%);
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section h2 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 38px;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .cta-section p {
+            color: rgba(255,255,255,0.65);
+            font-size: 17px;
+            margin-bottom: 36px;
+            max-width: 520px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: var(--orange);
+            color: var(--white);
+            padding: 16px 40px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+        }
+
+        .btn-cta:hover {
+            background: var(--orange-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(227, 61, 36, 0.35);
+        }
+
+        /* ===================== FOOTER ===================== */
+        .site-footer {
+            background: var(--navy-deep);
+            padding: 56px 0 32px;
+            border-top: 3px solid var(--orange);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand .logo-mark {
+            color: var(--white);
+            font-size: 24px;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.45);
+            font-size: 13px;
+            line-height: 1.8;
+            margin-top: 16px;
+        }
+
+        .footer-col h4 {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: rgba(255,255,255,0.5);
+            margin-bottom: 20px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li { margin-bottom: 10px; }
+
+        .footer-col ul a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .footer-col ul a:hover { color: var(--orange); }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,0.35);
+            font-size: 13px;
+        }
+
+        .footer-bottom a {
+            color: rgba(255,255,255,0.35);
+            text-decoration: none;
+            font-size: 13px;
+            margin-left: 24px;
+            transition: color 0.2s;
+        }
+
+        .footer-bottom a:hover { color: rgba(255,255,255,0.6); }
+
+        /* ===================== RESPONSIVE ===================== */
+        @media (max-width: 1024px) {
+            .hero-image-float { display: none; }
+            .intro-grid { grid-template-columns: 1fr; gap: 40px; }
+            .app-grid { grid-template-columns: repeat(2, 1fr); }
+            .process-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-grid { grid-template-columns: 1fr; }
+            .why-item--full { max-width: 100%; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-toggle { display: block; }
+            .hero { padding: 80px 0 120px; }
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            .intro { padding: 56px 0; }
+            .intro-text h2 { font-size: 28px; }
+            .section-header h2 { font-size: 28px; }
+            .app-grid { grid-template-columns: 1fr; }
+            .process-grid { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .applications,
+            .processes,
+            .why-advanctek,
+            .faq,
+            .cta-section { padding: 56px 0; }
+            .cta-section h2 { font-size: 30px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+            .footer-bottom a { margin-left: 0; margin-right: 16px; }
+        }
+
+        @media (max-width: 480px) {
+            .header-inner { height: 60px; }
+            .logo-mark { font-size: 22px; }
+            .hero { padding: 60px 0 100px; }
+            .container { padding: 0 16px; }
+            .inline-form-wrapper { padding: 28px 20px 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <div>
+                    <div class="logo-mark">Advanc<span>TEK</span></div>
+                    <div class="logo-sub">A CVG Brand</div>
+                </div>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Markets Served</a></li>
+                    <li><a href="#">Processes</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Learn</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#quote-form" class="btn-quote">Get a Quote</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+        <div class="hero-grid-pattern"></div>
+        <div class="container hero-content">
+            <span class="hero-label">Specializations</span>
+            <h1>Plastic Manufacturing for Specialty &amp; Low&#8209;Speed&nbsp;Vehicles</h1>
+            <p>AdvancTEK engineers and manufactures durable, lightweight plastic components for the specialty vehicle market — from golf carts and RVs to neighborhood electric vehicles and off&#8209;highway vehicles — backed by 35+ years of certified manufacturing expertise.</p>
+        </div>
+        <div class="hero-image-float">Hero Image — Specialty Vehicles</div>
+        <div class="hero-angle">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon fill="#ffffff" points="0,80 1440,80 1440,0"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ==================== INTRODUCTION + FORM ==================== -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <h2>Custom Plastic Solutions for the Growing Specialty Vehicle Market</h2>
+                    <p>The specialty vehicle segment is accelerating. Electric golf carts, neighborhood electric vehicles (NEVs), recreational vehicles, and purpose-built utility platforms are driving demand for plastic components that are lighter, more durable, and more cost-effective than traditional materials.</p>
+                    <p>AdvancTEK delivers <strong>plastic molded products for low speed vehicles</strong> and <strong>off-highway vehicles</strong> that meet the distinct demands of this market — UV stability for outdoor exposure, impact resistance for rugged duty cycles, thermal performance for enclosed cabins, and weight reduction that extends range on electric platforms.</p>
+                    <p>With <strong>IATF 16949</strong> and <strong>ISO 14001</strong> certified facilities across the United States and Mexico, AdvancTEK brings automotive-grade quality systems to every specialty vehicle program — whether you need 500 RIM enclosures or 500,000 injection molded brackets.</p>
+                </div>
+
+                <!-- INLINE QUOTE FORM -->
+                <div class="inline-form-wrapper" id="quote-form">
+                    <h3>Request a Quote</h3>
+                    <p>Tell us about your specialty vehicle project. Our engineering team will respond within 48 hours.</p>
+                    <form action="#" method="post" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="first-name">First Name <span class="required">*</span></label>
+                                <input type="text" id="first-name" name="first_name" placeholder="First Name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="last-name">Last Name <span class="required">*</span></label>
+                                <input type="text" id="last-name" name="last_name" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="email@company.com" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-row form-row--full">
+                            <div class="form-field">
+                                <label for="company">Company Name <span class="required">*</span></label>
+                                <input type="text" id="company" name="company" placeholder="Company Name" required>
+                            </div>
+                        </div>
+                        <div class="form-row form-row--full">
+                            <div class="form-field">
+                                <label for="process">Process of Interest</label>
+                                <select id="process" name="process">
+                                    <option value="" disabled selected>Select a process</option>
+                                    <option value="injection-molding">Injection Molding</option>
+                                    <option value="thermoforming">Thermoforming</option>
+                                    <option value="rim">Reaction Injection Molding (RIM)</option>
+                                    <option value="compression-molding">Compression Molding</option>
+                                    <option value="not-sure">Not Sure — Need Guidance</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row form-row--full">
+                            <div class="form-field">
+                                <label for="message">How Can We Help? <span class="required">*</span></label>
+                                <textarea id="message" name="message" placeholder="Tell us about your project — part type, estimated volume, material requirements, timeline..." required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-submit">
+                            <button type="submit">Submit Request</button>
+                        </div>
+                        <p class="form-disclaimer">By submitting this form you agree to our privacy policy. We will never share your information with third parties.</p>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== APPLICATIONS ==================== -->
+    <section class="applications">
+        <div class="container">
+            <div class="section-header">
+                <h2>Plastic Manufacturing for Specialty Vehicles Across Key Segments</h2>
+                <p>From street-legal low-speed vehicles to heavy-duty off-highway platforms, AdvancTEK manufactures plastic components tailored to each vehicle category.</p>
+            </div>
+            <div class="app-grid">
+
+                <!-- Golf Carts & NEVs -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="7" cy="18" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M3 18h1.5M9.5 18h5M19.5 18H21"/><path d="M5 18V12l3-5h6l2 3h3v8"/><path d="M8 7h4"/></svg>
+                    </div>
+                    <h3>Golf Carts &amp; NEVs</h3>
+                    <p>Body panels, dashboards, fenders, roof assemblies, and storage compartments engineered for continuous UV exposure and all-weather durability on the course, the campus, and the road.</p>
+                </div>
+
+                <!-- Recreational Vehicles -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="6" width="18" height="10" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M20 10h2v4h-2"/><path d="M5 6V4h6v2"/><line x1="6" y1="10" x2="12" y2="10"/></svg>
+                    </div>
+                    <h3>Recreational Vehicles (RVs)</h3>
+                    <p>Interior trim, sidewall panels, roof components, storage solutions, and shower surrounds produced through <strong>recreational vehicle thermoforming</strong> and injection molding for lightweight, moisture-resistant performance.</p>
+                </div>
+
+                <!-- Off-Highway & Utility -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6"/><path d="M3 17V10l4-5h8l3 4h3v8"/><line x1="7" y1="5" x2="7" y2="10"/><line x1="4" y1="10" x2="18" y2="10"/></svg>
+                    </div>
+                    <h3>Off-Highway &amp; Utility Vehicles</h3>
+                    <p>Rugged fenders, hoods, bed liners, cargo enclosures, and protective covers built to withstand the extreme vibration, debris impact, and temperature swings off-highway vehicles encounter daily.</p>
+                </div>
+
+                <!-- Neighborhood Electric Vehicles -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="8" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/><path d="M9 18h4"/><path d="M19 12h2"/><path d="M12 4v3"/><path d="M10 5l2 2 2-2"/></svg>
+                    </div>
+                    <h3>Neighborhood Electric Vehicles</h3>
+                    <p>Lightweight body panels, charging port housings, instrument clusters, and aerodynamic fairings for street-legal low-speed electric vehicles where every gram impacts range.</p>
+                </div>
+
+                <!-- Specialty & Custom Builds -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <h3>Specialty &amp; Custom Builds</h3>
+                    <p>Low-volume and one-off production for specialty conversions, mobile medical units, campus transport vehicles, and industrial utility carts requiring custom plastic solutions.</p>
+                </div>
+
+                <!-- Trailers & Towable Units -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <svg viewBox="0 0 24 24"><rect x="6" y="6" width="14" height="10" rx="1"/><circle cx="10" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M6 11H2"/><line x1="12" y1="18" x2="14" y2="18"/></svg>
+                    </div>
+                    <h3>Trailers &amp; Towable Units</h3>
+                    <p>Wall panels, interior linings, exterior cladding, and structural components for enclosed cargo trailers and towable recreational units — replacing wood and metal with lighter, corrosion-free plastics.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROCESSES ==================== -->
+    <section class="processes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Four Proven Processes for Specialty Vehicle Components</h2>
+                <p>AdvancTEK applies the right plastic manufacturing process to every part — matching volume, geometry, material, and performance requirements to the optimal technology.</p>
+            </div>
+            <div class="process-grid">
+
+                <!-- Injection Molding -->
+                <div class="process-card">
+                    <div class="process-icon">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="18" rx="1"/><path d="M11 8h8a2 2 0 012 2v4a2 2 0 01-2 2h-8"/><line x1="15" y1="8" x2="15" y2="16"/></svg>
+                    </div>
+                    <h3>Injection Molding</h3>
+                    <p>High-volume production of precision plastic components across presses from 65T to 3,500T. Ideal for dashboards, console housings, clips, brackets, and interior trim on golf cart and NEV platforms.</p>
+                </div>
+
+                <!-- Thermoforming -->
+                <div class="process-card">
+                    <div class="process-icon">
+                        <svg viewBox="0 0 24 24"><path d="M4 14c0 4 3.5 6 8 6s8-2 8-6"/><path d="M4 14V6h16v8"/><line x1="4" y1="10" x2="20" y2="10"/><path d="M8 6V4"/><path d="M16 6V4"/></svg>
+                    </div>
+                    <h3>Thermoforming</h3>
+                    <p>Cost-effective forming of large panels and enclosures up to 6'×8'. The process behind <strong>recreational vehicle thermoforming</strong> — producing RV interior panels, roof sections, fender liners, and bed liners via vacuum, pressure, and twin-sheet forming.</p>
+                </div>
+
+                <!-- RIM -->
+                <div class="process-card">
+                    <div class="process-icon">
+                        <svg viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M8 6h8l2 4v8a2 2 0 01-2 2H8a2 2 0 01-2-2v-8l2-4z"/><path d="M6 12h12"/></svg>
+                    </div>
+                    <h3>Reaction Injection Molding&nbsp;(RIM)</h3>
+                    <p>Lightweight polyurethane parts with superior acoustic and thermal insulation properties. Ideal for RV wall panels, golf cart body components, and specialty enclosures in volumes of 500 to 10,000 units annually.</p>
+                </div>
+
+                <!-- Compression Molding -->
+                <div class="process-card">
+                    <div class="process-icon">
+                        <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="4" rx="1"/><rect x="4" y="18" width="16" height="4" rx="1"/><path d="M4 6v2a2 2 0 002 2h12a2 2 0 002-2V6"/><path d="M4 18v-2a2 2 0 012-2h12a2 2 0 012 2v2"/><path d="M8 10v4"/><path d="M12 10v4"/><path d="M16 10v4"/></svg>
+                    </div>
+                    <h3>Compression Molding</h3>
+                    <p>Large-format structural components including headliners, acoustic panels, and load floors. Handles deep-draw geometries for roof assemblies and structural panels across the specialty vehicle range.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY ADVANCTEK ==================== -->
+    <section class="why-advanctek">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Specialty Vehicle Manufacturers Choose AdvancTEK</h2>
+            </div>
+            <div class="why-grid">
+
+                <div class="why-item">
+                    <div class="why-number">01</div>
+                    <div>
+                        <h3>Multi-Process Capability</h3>
+                        <p>One supplier for injection molding, thermoforming, RIM, and compression molding eliminates supply chain complexity and consolidates quality accountability.</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-number">02</div>
+                    <div>
+                        <h3>Large Part Expertise</h3>
+                        <p>Presses up to 3,500 tons and thermoforming capacity up to 6'×8' handle the oversized body panels, enclosures, and structural parts specialty vehicles demand.</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-number">03</div>
+                    <div>
+                        <h3>U.S. &amp; Mexico Manufacturing</h3>
+                        <p>Facilities in North Carolina, Virginia, and Saltillo, Mexico provide geographic flexibility, nearshoring advantages, and proximity to key OEM assembly plants.</p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <div class="why-number">04</div>
+                    <div>
+                        <h3>Design Through Production</h3>
+                        <p>In-house engineering, mold flow simulation, rapid prototyping, and DFM analysis support your program from first concept through production launch.</p>
+                    </div>
+                </div>
+
+                <div class="why-item why-item--full">
+                    <div class="why-number">05</div>
+                    <div>
+                        <h3>Certified Quality</h3>
+                        <p>IATF 16949 and ISO 14001 certified processes deliver automotive-grade quality and environmental management to every specialty vehicle component.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+
+                <!-- First FAQ open by default -->
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">What types of specialty vehicles does AdvancTEK manufacture plastic components for?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">AdvancTEK manufactures plastic molded products for low speed vehicles, golf carts, recreational vehicles (RVs), neighborhood electric vehicles (NEVs), off-highway vehicles, utility carts, enclosed trailers, campus transport vehicles, and custom specialty builds. Our four manufacturing processes cover parts from small precision brackets to full body panels.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">Which plastic manufacturing process is best for low-speed vehicle components?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">The right process depends on your production volume, part size, and complexity. Injection molding is best for high-volume precision parts. Thermoforming handles large panels cost-effectively at moderate volumes. Reaction injection molding (RIM) is ideal for medium-volume structural and insulated parts. Compression molding excels at large structural components with deep-draw geometries. Our engineering team will recommend the optimal process for your application.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">Can AdvancTEK handle both prototype and production volumes?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes. We offer rapid prototyping with wood or epoxy tooling for design validation and functional testing, then scale to full production tooling across all four manufacturing processes. This single-source approach accelerates the transition from prototype approval to volume production.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">Does AdvancTEK offer design support for new specialty vehicle programs?</button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes. Our full design and development services include conceptualization, CAE/FEA analysis, material selection, mold flow simulation, and in-house tool design. We partner with specialty vehicle OEMs from initial concept through production launch, providing DFM guidance that reduces cost and accelerates time to market.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Find a Way with AdvancTEK</h2>
+                <p>Ready to source plastic components for your specialty vehicle program? Schedule a meeting with our engineering team.</p>
+                <a href="#quote-form" class="btn-cta">Book an Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-mark">Advanc<span>TEK</span></div>
+                    <p>7800 Walton Parkway<br>New Albany, OH 43054<br><br>614.289.5360</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">Who We Are</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Certifications</a></li>
+                        <li><a href="#">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Processes</h4>
+                    <ul>
+                        <li><a href="#">Injection Molding</a></li>
+                        <li><a href="#">Thermoforming</a></li>
+                        <li><a href="#">Reaction Injection Molding</a></li>
+                        <li><a href="#">Compression Molding</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Get a Quote</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AdvancTEK. A CVG Brand. All rights reserved.</p>
+                <div>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FAQ ACCORDION JS ==================== -->
+    <script>
+        document.querySelectorAll('.faq-question').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var item = this.parentElement;
+                var isActive = item.classList.contains('active');
+
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(function(el) {
+                    el.classList.remove('active');
+                    el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+
+                // Open clicked if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
